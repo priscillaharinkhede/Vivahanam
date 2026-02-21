@@ -1,0 +1,89 @@
+/* Simple CSS for Vivahanam */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fdf6e3;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #ff6f61;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin-bottom: 10px;
+    font-size: 32px;
+}
+
+nav a {
+    margin: 0 15px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.container {
+    max-width: 500px;
+    margin: 50px auto;
+    background-color: #fff3e0;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 0 px rgba(0,0,0,0.1);
+}
+
+.container h2 {
+    color: #ff6f61;
+    margin-bottom: 20px;
+}
+
+input[type="text"], input[type="password"] {
+    width: 80%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #ff6f61;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #ff3b2e;
+}
+
+footer {
+    text-align: center;
+    padding: 20px 0;
+    background-color: #ff6f61;
+    color: white;
+    margin-top: 50px;
+footer {
+    text-align: center;
+    padding: 20px 0;
+    background-color: #ff6f61;
+    color: white;
+    margin-top: 50px;
+}footer {
+    text-align: center;
+    padding: 20px 0;
+    background-color: #ff6f61;
+    color: white;
+    margin-top: 50px;
+}
